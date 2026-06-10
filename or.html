@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Origen - La Granja</title>
+    <style>
+        body { font-family: 'JetBrains Mono', monospace; background-image:url(img/d8ec8f.png); padding: 40px; }
+	  .contenido { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align:justify; }
+        h1 { color: #1b5e20; }
+        .boton { display: inline-block; margin-top: 20px; padding: 10px; background: #1b5e20; color: white; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="contenido">
+        <h1>Historia y Origen</h1>
+        <p>La Granja es una congregación con una identidad profundamente arraigada en la Cuenca del Papaloapan. Su crecimiento se aceleró durante el siglo XX gracias a la expansión de las vías ferroviarias y las grandes haciendas agrícolas que definieron el paisaje de Veracruz. Así también debido a fraccionamientos masivos o asentamientos en la periferia de las ciudades vecinas.</p>
+        <p>A causa de esos asentamientos la comunidad se epandió rápidamente convirtiendose en una localidad con poco más de 1200 habitantes trabajando para empresas fuera de la comunidad, o en empresas que se fundaron o trasladaron alrededor de la zona.</p>
+	<br>
+    <center>
+        <img src="img/tradicion-de-cultivar-frijol.jpg" width="350">
+        <img src="img/primaria-de-comunidad-en-La-Granja-municipio-de-Tres-Valles.jpeg" width="350">
+    </center>
+        <br>
+        <a href="index.html" class="boton">Volver al Inicio</a>
+    </div>
+<hr style="margin-top: 30px; border-top: 1px solid #ddd;">
+<h4 style="color: #1b5e20;">Fuentes de consulta:</h4>
+<ul style="font-size: 0.8em; color: #555;">
+    <li><a href="https://www.tresvalles.gob.mx/" target="_blank">https://www.tresvalles.gob.mx/</a></li>
+    <li><a href="https://share.google/qpd5yZiPNHAwivIGn" target="_blank">https://share.google/qpd5yZiPNHAwivIGn</a></li>
+    <li><a href="https://share.google/Iu6bcdFvFUxgQ7ChP" target="_blank">https://share.google/Iu6bcdFvFUxgQ7ChP</a></li>
+</ul>
+<audio id="audioFondo" loop>
+    <source src="media/Wet Hands.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+    var miAudio = document.getElementById("audioFondo");
+    
+    miAudio.volume = 0.2;
+
+    document.addEventListener("click", function() {
+        if (miAudio.paused) {
+            miAudio.play();
+        } else {
+            miAudio.pause();
+        }
+    });
+</script>
+</body>
+</html>

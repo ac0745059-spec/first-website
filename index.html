@@ -1,0 +1,125 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>La Granja Tres Valles, Veracruz</title>
+<style>
+        body {
+            background-image: url(img/agricultural-land.jpg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #2c3e50;
+        }
+        .overlay {
+            background-color: rgba(240, 244, 241, 0.85); 
+            min-height: 100vh;
+        }
+        header {
+            background-color: green;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        .panel-container {
+			text-align:justify;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .panel {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 280px;
+            padding: 20px;
+            margin: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .panel:hover {
+            transform: scale(1.05);
+            border-color: green;
+        }
+        .panel p {
+            font-size: 0.95em;
+            line-height: 1.4;
+        }
+</style>
+</head>
+<body>
+<header>
+	<h1> Bienvenidos a La Granja </h1>
+	<p> Tres Valles, Veracruz - Corazón de la Cuenca de Papaloapan </p>
+    <p> En este espacio podrás explorar todo acerca de esta pequeña localidad llamada La Granja, en la cual descubrirás nueva vida y vibras totalmente diferentes a lo que estás acostumbrado.</p>
+    <p><i>Consulta los siguientes paneles para más información</i></p>
+</header>
+       <div class="container">
+        <h2>Conoce nuestra esencia</h2>
+        <div class="panel-container">
+            <div class="panel">
+                <div>
+                    <h2>Origen de la Comunidad</h2>
+                    <p>Surgida con la expansión del ferrocarril y las haciendas, La Granja es hoy una parte rural considerable de Tres Valles.</p>
+                </div>
+                <a href="or.html" class="boton-link">Leer historia</a>
+            </div>
+
+            <div class="panel">
+                <div>
+                    <h2>Fuente Económica Principal</h2>
+                    <p>Impulsada por la zafra de caña y empresas como el <b>Ingenio Tres Valles</b> y <b>Bio Pappel</b>.</p>
+                </div>
+                <a href="ec.html" class="boton-link">Ver industria</a>
+            </div>
+
+            <div class="panel">
+                <div>
+                    <h2>Lugares de Interés</h2>
+                    <p>Explora la calidez de nuestras tradiciones y los paisajes naturales.</p>
+                </div>
+                <a href="li.html" class="boton-link">Explorar guía</a>
+<hr style="margin-top: 50px; border: 0; border-top: 1px solid #ddd;">
+
+    <footer> <div style="margin-top: 15px; text-align: center; font-family: Arial, sans-serif;">
+    <p style="margin-bottom: 5px; color: #4e342e; font-size: 14px; font-weight: bold;">
+Contador de visitas
+    </p>
+    <span id="numero-contador" style="background-color: #2e7d32; color: white; padding: 5px 15px; border-radius: 5px; font-size: 18px; font-weight: bold; font-family: 'Courier New', Courier, monospace; box-shadow: 0px 2px 4px rgba(0,0,0,0.2);">
+        0000
+    </span>
+</div>
+
+<script>
+    // Función que maneja el contador
+    function miContador() {
+        let visitas = localStorage.getItem('contador_granja');
+        if (visitas) {
+            visitas = parseInt(visitas) + 1;
+        } else {
+            visitas = 1;
+        }
+                localStorage.setItem('contador_granja', visitas);
+        let numeroFormateado = visitas.toString().padStart(4, '0');
+        
+        document.getElementById('numero-contador').innerText = numeroFormateado;}
+    window.onload = miContador;
+</script>
+    </footer>
+</body>
+</html>
